@@ -51,7 +51,6 @@ public class UserServiceImpl implements UserService {
 		//userRepository.save(usr);
 		return usr;
 	}
-
 	@Override
 	public List<User> findAllUsers() {
 		// TODO Auto-generated method stub
